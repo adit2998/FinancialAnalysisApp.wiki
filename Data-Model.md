@@ -3,4 +3,7 @@ This is the page for referencing the datamodel. (Currently only supporting local
 Database: DeepValDb
 
 Collections
-- historicalFinancials: One document in this collection will store a processed dataframe for a particular company.
+- preliminaryInfo: One document will store basic info of a company.
+- historicalFinancials: One document in this collection will store a processed dataframe extracted from the financial documents for a particular company.
+- reportDetails: One document will store various information extracted from the 10K/10Q/Proxy statements of the company.
+- historicalPrices: One document will store historical stock prices recorded for the company.
